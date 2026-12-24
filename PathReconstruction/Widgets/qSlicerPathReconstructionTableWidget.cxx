@@ -16,6 +16,7 @@
 ==============================================================================*/
 
 #include "qSlicerPathReconstructionTableWidget.h"
+#include "ui_qSlicerPathReconstructionTableWidget.h"
 
 #include "vtkSlicerPathReconstructionLogic.h"
 
@@ -301,11 +302,7 @@ void qSlicerPathReconstructionTableWidget::updateGUIFromMRML()
   d->PathsTable->clear();
   d->PathsTable->setColumnCount( numberOfColumns );
   d->PathsTable->setHorizontalHeaderLabels( QStringList() << "ID" << "Markups" << "Model" );
-#if (QT_VERSION < QT_VERSION_CHECK(5, 0, 0))
-  d->PathsTable->horizontalHeader()->setResizeMode( QHeaderView::Stretch );
-#else
   d->PathsTable->horizontalHeader()->setSectionResizeMode( QHeaderView::Stretch );
-#endif
   d->PathsTable->setContextMenuPolicy( Qt::CustomContextMenu );
   d->PathsTable->setSelectionBehavior( QAbstractItemView::SelectRows ); // only select rows rather than cells
 
