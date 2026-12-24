@@ -19,19 +19,13 @@
 #define __qSlicerPathReconstructionModuleWidgetsAbstractPlugin_h
 
 #include <QtGlobal>
-#if (QT_VERSION < QT_VERSION_CHECK(5, 0, 0))
-#include <QDesignerCustomWidgetInterface>
-#else
 #include <QtUiPlugin/QDesignerCustomWidgetInterface>
-#endif
 #include "qSlicerPathReconstructionModuleWidgetsPluginsExport.h"
 
 class Q_SLICER_QTMODULES_PATHRECONSTRUCTION_WIDGETS_PLUGINS_EXPORT qSlicerPathReconstructionModuleWidgetsAbstractPlugin
   : public QDesignerCustomWidgetInterface
 {
-#if (QT_VERSION >= QT_VERSION_CHECK(5, 0, 0))
   Q_PLUGIN_METADATA(IID "org.qt-project.Qt.QDesignerCustomWidgetInterface")
-#endif
   Q_INTERFACES(QDesignerCustomWidgetInterface);
 public:
 

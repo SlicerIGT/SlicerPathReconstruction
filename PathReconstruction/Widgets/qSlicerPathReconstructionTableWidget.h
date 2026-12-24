@@ -19,6 +19,10 @@
 #define __qSlicerPathReconstructionTableWidget_h
 
 // Qt includes
+#include <QTableWidget>
+
+// qMRMLWidgets includes
+#include "qMRMLNodeComboBox.h"
 #include "qSlicerWidget.h"
 
 // Slicer includes
@@ -26,7 +30,6 @@
 #include "vtkMRMLScene.h"
 
 #include "qSlicerPathReconstructionModuleWidgetsExport.h"
-#include "ui_qSlicerPathReconstructionTableWidget.h"
 
 class qSlicerPathReconstructionTableWidgetPrivate;
 
